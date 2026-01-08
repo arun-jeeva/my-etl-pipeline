@@ -1,6 +1,5 @@
 from pyspark.sql import SparkSession
 
-# Initialize Spark with Iceberg/Ozone configs
 spark = SparkSession.builder \
     .appName("VSCode-to-Hadoop-Test") \
     .config("spark.sql.catalog.ozone", "org.apache.iceberg.spark.SparkCatalog") \
@@ -15,6 +14,6 @@ df = spark.createDataFrame(data, ["component", "id"])
 # Show and Write
 df.show()
 print("Writing to Ozone...")
-# df.write.toTable("ozone.db.test_table") 
+#df.write.mode("append").toTable("ozone.db.test_table")
 
 spark.stop()

@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Tue Jan 06 20:46:33 EST 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019b-9622-5c5d-00000588b938 
+on database directory memory:/home/jeeva/my-etl-pipeline with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@76ed5528 
+Loaded from file:/usr/local/spark/jars/derby-10.16.1.1.jar
+java.vendor=Ubuntu
+java.runtime.version=21.0.9+10-Ubuntu-124.04
+user.dir=/home/jeeva/my-etl-pipeline
+os.name=Linux
+os.arch=amd64
+os.version=5.15.167.4-microsoft-standard-WSL2
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
